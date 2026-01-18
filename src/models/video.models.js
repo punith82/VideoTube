@@ -27,7 +27,7 @@ const videoSchema = new Schema(
       required: true,
     },
     isPublished: {
-      type: Number,
+      type: Boolean,
       default: true,
     },
     owner: {
@@ -38,4 +38,4 @@ const videoSchema = new Schema(
   { timestamps: true }
 );
 videoSchema.plugin(mongooseAggregatePaginate);
-export const Video = mongoose.model("Vedio", videoSchema);
+export const Video = mongoose.model("Video", videoSchema);

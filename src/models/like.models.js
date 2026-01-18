@@ -22,3 +22,5 @@ const likeSchema = new Schema(
   { timestamps: true }
 );
 const Like = mongoose.model("Like", likeSchema);
+
+export { Like };
